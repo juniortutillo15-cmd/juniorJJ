@@ -1,0 +1,74 @@
+.contenedor{
+    background-color: rgb(50, 235, 204);
+    width: 1024px;
+    height: auto ;
+    margin: 0 auto 50px;
+}
+.titulo{
+    background-color: rgb(241, 102, 109);
+    width: 1000px;
+    height: 200px;
+    margin: 0 auto;
+}
+.lista{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    display: flex;
+
+}
+.lista li{
+    margin: 0;
+
+}
+.lista li a{
+    display: block;
+    padding: 10px 50px;
+    color: rgb(10,2,0);
+    text-decoration: nome;
+}
+.lista li a:hover{
+background-color:rgb(179,61,169);
+color:rgb(211, 211, 67);
+}
+.lista li a:active{
+  background-color:darkblue;
+  color: white;   
+}
+.menu{
+    background-color: rgb(118, 236, 163);
+    width: 1000px;
+    height: 50px;
+    margin: 0 auto;
+}
+.bienvenida{
+    background-color: rgb(243, 241, 111);
+    width: 450px;
+    height: auto;
+    float: left;
+    margin: 0 auto 50px;
+    margin-left: 13px;
+}
+.informacion{
+    background-color: rgb(121, 203, 241);
+    width: 520px;
+    height: 50px;
+    float: right;
+     margin: 0 auto 50px;
+    margin-right: 12px;
+}
+.pie {
+    background-color: rgb(169, 157, 241);
+    width:1000px ;
+    height: 75px;
+    margin: 0 auto 50px;
+    clear: both;
+   margin: 0 auto; 
+
+}
+.susti{
+    width: 250px;
+    height: 200px;
+    object-fit: contain;
+}
